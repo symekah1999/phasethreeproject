@@ -1,0 +1,4 @@
+# Ignoring Large Files
+# The following files are large and should be ignored by Git to prevent performance issues.
+crash_data/
+*.csv
